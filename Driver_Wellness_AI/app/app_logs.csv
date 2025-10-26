@@ -1,0 +1,3 @@
+timestamp,event,data
+2025-10-25T07:16:44.313025,alert,"{'frames': 18, 'blinks': 11, 'yawns': 2}"
+2025-10-25T07:22:56.736092,alert,"{'frames': 18, 'blinks': 11, 'yawns': 2}"
